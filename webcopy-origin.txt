@@ -1,0 +1,844 @@
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=e8b86a78.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_089b838c45248dd556f4a6a93aa8ff72_79.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-4
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=e8b86a78.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_0e0a3cfcaf5916e5f1ee062518f035f9_79.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-5
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=e8b86a78.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_469ba21975398474d588d07c4839fa1c_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-22
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=e8b86a78.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_66a737ece71c058070854a84423fee8b_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-18
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=e8b86a78.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_87708a6ed28af468a4f2ee4ce5bce397_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-12
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=e8b86a78.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_ba77870030c3b3991c5af3269f034021_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-14
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=e8b86a78.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_dbf7256e4c4a3e63c7f0fe6dceb8aba8_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-16
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=f161c632.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_089b838c45248dd556f4a6a93aa8ff72_79.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=f161c632.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_2a4e2b39b4d0c9f79ce5f13357abc9fe_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-10
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=f161c632.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_5dde979a5108933608ec98a6d878353a_79.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-8
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=f161c632.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_6700dfc26774a552c21207d1a94e781e_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-20
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.VerticalMenu_uiType_NativeMapper%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dom_store%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.removeDynamicModelTopologyFromSiteAssets%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5286.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=f161c632.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=true&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-features&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_75d86cf3ea1755779d26184f9ca74f55_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-1
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=6d62c4d9.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_089b838c45248dd556f4a6a93aa8ff72_79.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-2
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=6d62c4d9.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_2a4e2b39b4d0c9f79ce5f13357abc9fe_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-11
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=6d62c4d9.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_5dde979a5108933608ec98a6d878353a_79.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-9
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=6d62c4d9.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_6700dfc26774a552c21207d1a94e781e_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-21
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=6d62c4d9.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_75d86cf3ea1755779d26184f9ca74f55_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14930.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-3
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=c545e29b.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_089b838c45248dd556f4a6a93aa8ff72_79.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-6
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=c545e29b.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_0e0a3cfcaf5916e5f1ee062518f035f9_79.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-7
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=c545e29b.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_469ba21975398474d588d07c4839fa1c_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-23
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=c545e29b.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_66a737ece71c058070854a84423fee8b_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-19
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=c545e29b.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_87708a6ed28af468a4f2ee4ce5bce397_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-13
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=c545e29b.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_ba77870030c3b3991c5af3269f034021_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-15
+Content Type: application/json
+
+Uri: https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision={"14271d6f-ba62-d045-549b-ab972ae1f70e":"25"}&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNewLoginSocialBarCustomMenuPositioning%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.disableBuilderWixComponents%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.isClassNameToRootEnabled%2C.propsCarmiMappersMigration1%2C.propsCarmiMappersMigration4%2C.propsCarmiMappersMigration5%2C.svgResolver_2%2C.takeAppDependenciesFromCSM%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5286.0&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https:%2F%2Fwww.francescatheguide.com&fileId=c545e29b.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=c7e28d67-161b-4b1c-9f3c-5c192da5860d&module=thunderbolt-platform&oneDocEnabled=true&originalLanguage=en&pageId=efe9a6_dbf7256e4c4a3e63c7f0fe6dceb8aba8_78.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=[{"artifactId":"editor-elements"%2C"namespace":"wixui"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}%2C{"artifactId":"editor-elements"%2C"namespace":"dsgnsys"%2C"url":"https:%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.14937.0"}]&remoteWidgetStructureBuilderVersion=1.251.0&siteId=520441c4-8263-4081-8168-35718ce3167d&siteRevision=80&staticHTMLComponentUrl=https:%2F%2Fwww-francescatheguide-com.filesusr.com%2F&viewMode=desktop
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\pages\pages\thunderbolt-17
+Content Type: application/json
+
+Uri: https://static.parastorage.com/client/pfavico.ico
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\client\pfavico.ico
+Content Type: image/vnd.microsoft.icon
+
+Uri: https://static.parastorage.com/fonts/v2/1ca3c197-aa89-4e46-9e10-6b0e6617534b/v1/cormorantgaramond.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\1ca3c197-aa89-4e46-9e10-6b0e6617534b\v1\cormorantgaramond.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/23429df5-0e83-4edd-99dc-6eba8a3adec7/v1/reklamescriptw00-medium.latin-ext.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\23429df5-0e83-4edd-99dc-6eba8a3adec7\v1\reklamescriptw00-medium.latin-ext.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/23429df5-0e83-4edd-99dc-6eba8a3adec7/v1/reklamescriptw00-medium.latin.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\23429df5-0e83-4edd-99dc-6eba8a3adec7\v1\reklamescriptw00-medium.latin.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/23429df5-0e83-4edd-99dc-6eba8a3adec7/v1/reklamescriptw00-medium.math.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\23429df5-0e83-4edd-99dc-6eba8a3adec7\v1\reklamescriptw00-medium.math.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/23429df5-0e83-4edd-99dc-6eba8a3adec7/v1/reklamescriptw00-medium.other.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\23429df5-0e83-4edd-99dc-6eba8a3adec7\v1\reklamescriptw00-medium.other.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/23429df5-0e83-4edd-99dc-6eba8a3adec7/v1/reklamescriptw00-medium.symbols.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\23429df5-0e83-4edd-99dc-6eba8a3adec7\v1\reklamescriptw00-medium.symbols.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/2af1bf48-e783-4da8-9fa0-599dde29f2d5/v1/helvetica-lt-w10-roman.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\2af1bf48-e783-4da8-9fa0-599dde29f2d5\v1\helvetica-lt-w10-roman.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/2af1bf48-e783-4da8-9fa0-599dde29f2d5/v1/helvetica-w01-roman.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\2af1bf48-e783-4da8-9fa0-599dde29f2d5\v1\helvetica-w01-roman.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/2af1bf48-e783-4da8-9fa0-599dde29f2d5/v1/helvetica-w02-roman.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\2af1bf48-e783-4da8-9fa0-599dde29f2d5\v1\helvetica-w02-roman.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/2b314759-ac8f-48f7-9f7c-e863778ad50d/v1/cormorantgaramond.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\2b314759-ac8f-48f7-9f7c-e863778ad50d\v1\cormorantgaramond.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-lt-w10-bold.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\2f12de04-5ca4-4ada-9e66-a958673b12b5\v1\helvetica-lt-w10-bold.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w01-bold.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\2f12de04-5ca4-4ada-9e66-a958673b12b5\v1\helvetica-w01-bold.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/2f12de04-5ca4-4ada-9e66-a958673b12b5/v1/helvetica-w02-bold.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\2f12de04-5ca4-4ada-9e66-a958673b12b5\v1\helvetica-w02-bold.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/4d1efb28-c5f0-40bf-8a72-2be496cd7a17/v1/helvetica-neue.latin-ext.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\4d1efb28-c5f0-40bf-8a72-2be496cd7a17\v1\helvetica-neue.latin-ext.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/4d1efb28-c5f0-40bf-8a72-2be496cd7a17/v1/helvetica-neue.latin.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\4d1efb28-c5f0-40bf-8a72-2be496cd7a17\v1\helvetica-neue.latin.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/4d1efb28-c5f0-40bf-8a72-2be496cd7a17/v1/helvetica-neue.other.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\4d1efb28-c5f0-40bf-8a72-2be496cd7a17\v1\helvetica-neue.other.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/4ff5843c-24b1-481d-b1e6-75a00be1b055/v1/cormorantgaramond.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\4ff5843c-24b1-481d-b1e6-75a00be1b055\v1\cormorantgaramond.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/68b86ae9-7ca0-48cc-b777-6559005a8f94/v1/helveticaneuew10-45ligh.cyrillic.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\68b86ae9-7ca0-48cc-b777-6559005a8f94\v1\helveticaneuew10-45ligh.cyrillic.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/68b86ae9-7ca0-48cc-b777-6559005a8f94/v1/helveticaneuew10-45ligh.greek.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\68b86ae9-7ca0-48cc-b777-6559005a8f94\v1\helveticaneuew10-45ligh.greek.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/68b86ae9-7ca0-48cc-b777-6559005a8f94/v1/helveticaneuew10-45ligh.latin-ext.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\68b86ae9-7ca0-48cc-b777-6559005a8f94\v1\helveticaneuew10-45ligh.latin-ext.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/68b86ae9-7ca0-48cc-b777-6559005a8f94/v1/helveticaneuew10-45ligh.latin.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\68b86ae9-7ca0-48cc-b777-6559005a8f94\v1\helveticaneuew10-45ligh.latin.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/68b86ae9-7ca0-48cc-b777-6559005a8f94/v1/helveticaneuew10-45ligh.math.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\68b86ae9-7ca0-48cc-b777-6559005a8f94\v1\helveticaneuew10-45ligh.math.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/68b86ae9-7ca0-48cc-b777-6559005a8f94/v1/helveticaneuew10-45ligh.other.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\68b86ae9-7ca0-48cc-b777-6559005a8f94\v1\helveticaneuew10-45ligh.other.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/74290729-59ae-4129-87d0-2eec3974dce1/v1/avenir-lt-w01_85-heavy1475544.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\74290729-59ae-4129-87d0-2eec3974dce1\v1\avenir-lt-w01_85-heavy1475544.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/74290729-59ae-4129-87d0-2eec3974dce1/v1/avenir-lt-w05_85-heavy.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\74290729-59ae-4129-87d0-2eec3974dce1\v1\avenir-lt-w05_85-heavy.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\8eac109b-0fa9-42bf-a305-43e471e23779\v1\helvetica-w01-light.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w02-light.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\8eac109b-0fa9-42bf-a305-43e471e23779\v1\helvetica-w02-light.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/94060c7d-573a-4cb5-96cd-9b99f3a5b03c/v1/cormorantgaramond.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\94060c7d-573a-4cb5-96cd-9b99f3a5b03c\v1\cormorantgaramond.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/af36905f-3c92-4ef9-b0c1-f91432f16ac1/v1/avenir-lt-w01_35-light1475496.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\af36905f-3c92-4ef9-b0c1-f91432f16ac1\v1\avenir-lt-w01_35-light1475496.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/af36905f-3c92-4ef9-b0c1-f91432f16ac1/v1/avenir-lt-w05_35-light.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\af36905f-3c92-4ef9-b0c1-f91432f16ac1\v1\avenir-lt-w05_35-light.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/bcaffff6-40a1-4827-ace9-c65e93f5fb5f/v1/helveticaneuew02-45ligh.latin-ext.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\bcaffff6-40a1-4827-ace9-c65e93f5fb5f\v1\helveticaneuew02-45ligh.latin-ext.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/bcaffff6-40a1-4827-ace9-c65e93f5fb5f/v1/helveticaneuew02-45ligh.latin.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\bcaffff6-40a1-4827-ace9-c65e93f5fb5f\v1\helveticaneuew02-45ligh.latin.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/bcaffff6-40a1-4827-ace9-c65e93f5fb5f/v1/helveticaneuew02-45ligh.math.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\bcaffff6-40a1-4827-ace9-c65e93f5fb5f\v1\helveticaneuew02-45ligh.math.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/bcaffff6-40a1-4827-ace9-c65e93f5fb5f/v1/helveticaneuew02-45ligh.other.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\bcaffff6-40a1-4827-ace9-c65e93f5fb5f\v1\helveticaneuew02-45ligh.other.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/c24fcada-6239-48bc-8b88-9288338191c9/v1/proxima-n-w01-reg.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\c24fcada-6239-48bc-8b88-9288338191c9\v1\proxima-n-w01-reg.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/c24fcada-6239-48bc-8b88-9288338191c9/v1/proxima-n-w05-reg.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\c24fcada-6239-48bc-8b88-9288338191c9\v1\proxima-n-w05-reg.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/e333842f-0a84-43f9-9ab7-fb1093ba1628/v1/helveticaneuew01-45ligh.latin-ext.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\e333842f-0a84-43f9-9ab7-fb1093ba1628\v1\helveticaneuew01-45ligh.latin-ext.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/e333842f-0a84-43f9-9ab7-fb1093ba1628/v1/helveticaneuew01-45ligh.latin.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\e333842f-0a84-43f9-9ab7-fb1093ba1628\v1\helveticaneuew01-45ligh.latin.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/e333842f-0a84-43f9-9ab7-fb1093ba1628/v1/helveticaneuew01-45ligh.other.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\e333842f-0a84-43f9-9ab7-fb1093ba1628\v1\helveticaneuew01-45ligh.other.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/eca8b0cd-45d8-43cf-aee7-ca462bc5497c/v1/din-next-w01-light.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\eca8b0cd-45d8-43cf-aee7-ca462bc5497c\v1\din-next-w01-light.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/eca8b0cd-45d8-43cf-aee7-ca462bc5497c/v1/din-next-w02-light.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\eca8b0cd-45d8-43cf-aee7-ca462bc5497c\v1\din-next-w02-light.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/fonts/v2/eca8b0cd-45d8-43cf-aee7-ca462bc5497c/v1/din-next-w10-light.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\fonts\v2\eca8b0cd-45d8-43cf-aee7-ca462bc5497c\v1\din-next-w10-light.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/services/pro-gallery-tpa/1.1509.0/WixProGalleryViewerWidget.bundle.min.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\pro-gallery-tpa\1.1509.0\WixProGalleryViewerWidget.bundle.min.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/services/tag-manager-client/1.1028.0/siteTags.bundle.min.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\tag-manager-client\1.1028.0\siteTags.bundle.min.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/services/third-party/fonts/user-site-fonts/fonts/2aff4f81-3e97-4a83-9e6c-45e33c024796.ttf
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\third-party\fonts\user-site-fonts\fonts\2aff4f81-3e97-4a83-9e6c-45e33c024796.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://static.parastorage.com/services/third-party/fonts/user-site-fonts/fonts/64017d81-9430-4cba-8219-8f5cc28b923e.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\third-party\fonts\user-site-fonts\fonts\64017d81-9430-4cba-8219-8f5cc28b923e.woff2
+Content Type: application/octet-stream
+
+Uri: https://static.parastorage.com/services/third-party/fonts/user-site-fonts/fonts/7e90123f-e4a7-4689-b41f-6bcfe331c00a.eot?
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\third-party\fonts\user-site-fonts\fonts\7e90123f-e4a7-4689-b41f-6bcfe331c00a.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://static.parastorage.com/services/third-party/fonts/user-site-fonts/fonts/ab9cd062-380f-4b53-b1a7-c0bec7402235.svg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\third-party\fonts\user-site-fonts\fonts\ab9cd062-380f-4b53-b1a7-c0bec7402235.svg
+Content Type: image/svg+xml
+
+Uri: https://static.parastorage.com/services/third-party/fonts/user-site-fonts/fonts/e56ecb6d-da41-4bd9-982d-2d295bec9ab0.woff
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\third-party\fonts\user-site-fonts\fonts\e56ecb6d-da41-4bd9-982d-2d295bec9ab0.woff
+Content Type: application/x-font-woff
+
+Uri: https://static.parastorage.com/services/wix-thunderbolt/dist/browser-deprecation.bundle.es5.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\wix-thunderbolt\dist\browser-deprecation.bundle.es5.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/services/wix-thunderbolt/dist/main.1c5a9fde.bundle.min.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\wix-thunderbolt\dist\main.1c5a9fde.bundle.min.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/services/wix-thunderbolt/dist/main.d5ab5c16.bundle.min.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\wix-thunderbolt\dist\main.d5ab5c16.bundle.min.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/services/wix-thunderbolt/dist/main.renderer.99fa8096.bundle.min.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\wix-thunderbolt\dist\main.renderer.99fa8096.bundle.min.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-commons.336ba02d.bundle.min.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\wix-thunderbolt\dist\thunderbolt-commons.336ba02d.bundle.min.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-commons.7660a4b3.bundle.min.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\wix-thunderbolt\dist\thunderbolt-commons.7660a4b3.bundle.min.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/services/wix-vod-widget/1.4604.0/WixVideoViewerWidgetNoCss.bundle.min.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\services\wix-vod-widget\1.4604.0\WixVideoViewerWidgetNoCss.bundle.min.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYp3tKky2F7i6C.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3bmX5slCNuHLi8bLeY9MK7whWMhyjYp3tKky2F7i6C.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpHtKky2F7i6C.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpHtKky2F7i6C.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpntKky2F7i6C.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpntKky2F7i6C.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKky2F7i6C.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKky2F7i6C.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3WmX5slCNuHLi8bLeY9MK7whWMhyjYrEPzvD-EzhOp_D95AnI.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3WmX5slCNuHLi8bLeY9MK7whWMhyjYrEPzvD-EzhOp_D95AnI.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3WmX5slCNuHLi8bLeY9MK7whWMhyjYrEPzvD-FzhOp_D95AnI.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3WmX5slCNuHLi8bLeY9MK7whWMhyjYrEPzvD-FzhOp_D95AnI.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3WmX5slCNuHLi8bLeY9MK7whWMhyjYrEPzvD-HzhOp_D95AnI.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3WmX5slCNuHLi8bLeY9MK7whWMhyjYrEPzvD-HzhOp_D95AnI.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3WmX5slCNuHLi8bLeY9MK7whWMhyjYrEPzvD-KzhOp_D95.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3WmX5slCNuHLi8bLeY9MK7whWMhyjYrEPzvD-KzhOp_D95.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3WmX5slCNuHLi8bLeY9MK7whWMhyjYrEPzvD-OzhOp_D95AnI.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3WmX5slCNuHLi8bLeY9MK7whWMhyjYrEPzvD-OzhOp_D95AnI.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3YmX5slCNuHLi8bLeY9MK7whWMhyjQEl5fsA-IxBSL_g94.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3YmX5slCNuHLi8bLeY9MK7whWMhyjQEl5fsA-IxBSL_g94.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3YmX5slCNuHLi8bLeY9MK7whWMhyjQEl5fsQ-IxBSL_g94.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3YmX5slCNuHLi8bLeY9MK7whWMhyjQEl5fsQ-IxBSL_g94.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3YmX5slCNuHLi8bLeY9MK7whWMhyjQEl5fsw-IxBSL_g94.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3YmX5slCNuHLi8bLeY9MK7whWMhyjQEl5fsw-IxBSL_g94.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3YmX5slCNuHLi8bLeY9MK7whWMhyjQEl5fug-IxBSL_g94.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3YmX5slCNuHLi8bLeY9MK7whWMhyjQEl5fug-IxBSL_g94.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3YmX5slCNuHLi8bLeY9MK7whWMhyjQEl5fvg-IxBSL_g.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3YmX5slCNuHLi8bLeY9MK7whWMhyjQEl5fvg-IxBSL_g.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtFmSqn7B6DxjY.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtFmSqn7B6DxjY.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtGmSqn7B6DxjY.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtGmSqn7B6DxjY.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtHmSqn7B6DxjY.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtHmSqn7B6DxjY.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSqn7B6D.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSqn7B6D.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v16/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtMmSqn7B6DxjY.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v16\co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtMmSqn7B6DxjY.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v5/iEjm9hVxcattz37Y8gZwVVBiiiFZ1SMKhjDurTuPCI4.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v5\iEjm9hVxcattz37Y8gZwVVBiiiFZ1SMKhjDurTuPCI4.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v5/iEjm9hVxcattz37Y8gZwVVYUpUlN7yzNHgIMH66hSOI.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v5\iEjm9hVxcattz37Y8gZwVVYUpUlN7yzNHgIMH66hSOI.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v5/zuqx3k1yUEl3Eavo-ZPEAoNfVaeyxI1fRb3LCiKLt24.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v5\zuqx3k1yUEl3Eavo-ZPEAoNfVaeyxI1fRb3LCiKLt24.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/cormorantgaramond/v5/zuqx3k1yUEl3Eavo-ZPEAoWXH9gdibkBmfnjU2pcZcs.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\cormorantgaramond\v5\zuqx3k1yUEl3Eavo-ZPEAoWXH9gdibkBmfnjU2pcZcs.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v13/n7G4PqJvFP2Kubl0VBLDEA9QP145tN5qB9RQEnC5ftI.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v13\n7G4PqJvFP2Kubl0VBLDEA9QP145tN5qB9RQEnC5ftI.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v13/n7G4PqJvFP2Kubl0VBLDEPizZYmr4BUkAcTxjCN2kLE.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v13\n7G4PqJvFP2Kubl0VBLDEPizZYmr4BUkAcTxjCN2kLE.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v13/UC3ZEjagJi85gF9qFaBgIIWMvkC5IXg8PD2cMeMDjBI.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v13\UC3ZEjagJi85gF9qFaBgIIWMvkC5IXg8PD2cMeMDjBI.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v13/UC3ZEjagJi85gF9qFaBgILxv9TIgpWQaRKdG-_MdlP0.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v13\UC3ZEjagJi85gF9qFaBgILxv9TIgpWQaRKdG-_MdlP0.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgEM86xRbPQ.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgEM86xRbPQ.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgEM86xRbPQ.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgEM86xRbPQ.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgEM86xRbPQ.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgEM86xRbPQ.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgEM86xQ.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgEM86xQ.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFkD-vYSZviVYUb_rj3ij__anPXDTnogkk7yRZrPA.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFkD-vYSZviVYUb_rj3ij__anPXDTnogkk7yRZrPA.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFkD-vYSZviVYUb_rj3ij__anPXDTnohkk7yRZrPJ-M.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFkD-vYSZviVYUb_rj3ij__anPXDTnohkk7yRZrPJ-M.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFkD-vYSZviVYUb_rj3ij__anPXDTnojEk7yRZrPJ-M.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFkD-vYSZviVYUb_rj3ij__anPXDTnojEk7yRZrPJ-M.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFkD-vYSZviVYUb_rj3ij__anPXDTnojUk7yRZrPJ-M.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFkD-vYSZviVYUb_rj3ij__anPXDTnojUk7yRZrPJ-M.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFlD-vYSZviVYUb_rj3ij__anPXBYf9lW4e5j5hNKc.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFlD-vYSZviVYUb_rj3ij__anPXBYf9lW4e5j5hNKc.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFlD-vYSZviVYUb_rj3ij__anPXBYf9lWAe5j5hNKe1_w.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFlD-vYSZviVYUb_rj3ij__anPXBYf9lWAe5j5hNKe1_w.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFlD-vYSZviVYUb_rj3ij__anPXBYf9lWEe5j5hNKe1_w.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFlD-vYSZviVYUb_rj3ij__anPXBYf9lWEe5j5hNKe1_w.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFlD-vYSZviVYUb_rj3ij__anPXBYf9lWoe5j5hNKe1_w.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFlD-vYSZviVYUb_rj3ij__anPXBYf9lWoe5j5hNKe1_w.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFnD-vYSZviVYUb_rj3ij__anPXDTngOWwu4DRmFqWF_ljR.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFnD-vYSZviVYUb_rj3ij__anPXDTngOWwu4DRmFqWF_ljR.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFnD-vYSZviVYUb_rj3ij__anPXDTngOWwu5DRmFqWF_g.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFnD-vYSZviVYUb_rj3ij__anPXDTngOWwu5DRmFqWF_g.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFnD-vYSZviVYUb_rj3ij__anPXDTngOWwu6jRmFqWF_ljR.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFnD-vYSZviVYUb_rj3ij__anPXDTngOWwu6jRmFqWF_ljR.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFnD-vYSZviVYUb_rj3ij__anPXDTngOWwu6zRmFqWF_ljR.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\tag-bundler\api\v1\fonts-cache\googlefont\woff2\s\playfairdisplay\v18\nuFnD-vYSZviVYUb_rj3ij__anPXDTngOWwu6zRmFqWF_ljR.woff2
+Content Type: font/woff2
+
+Uri: https://static.parastorage.com/unpkg/core-js-bundle@3.2.1/minified.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\unpkg\core-js-bundle@3.2.1\minified.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/unpkg/focus-within-polyfill@5.0.9/dist/focus-within-polyfill.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\unpkg\focus-within-polyfill@5.0.9\dist\focus-within-polyfill.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/unpkg/lodash@4.17.21/lodash.min.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\unpkg\lodash@4.17.21\lodash.min.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/unpkg/react-dom@18.3.1/umd/react-dom.production.min.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\unpkg\react-dom@18.3.1\umd\react-dom.production.min.js
+Content Type: application/javascript
+
+Uri: https://static.parastorage.com/unpkg/react@18.3.1/umd/react.production.min.js
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\unpkg\react@18.3.1\umd\react.production.min.js
+Content Type: application/javascript
+
+Uri: https://static.wixstatic.com/media/efe9a6_063ccb6650ee4f0db767ae2fd61f26b8~mv2.png/v1/fill/w_193,h_193,fp_0.24_0.12,q_90,enc_avif,quality_auto/efe9a6_063ccb6650ee4f0db767ae2fd61f26b8~mv2.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_063ccb6650ee4f0db767ae2fd61f26b8~mv2.png\v1\fill\w_193,h_193,fp_0.24_0.12,q_90,enc_avif,quality_auto\efe9a6_063ccb6650ee4f0db767ae2fd61f26b8~mv2.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_0856e6fe308f49ccb38bf4c78e7f1274~mv2.jpg/v1/crop/x_30,y_34,w_971,h_734/fill/w_467,h_353,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/77007a494f80cf95ee28b8bb325463dc.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_0856e6fe308f49ccb38bf4c78e7f1274~mv2.jpg\v1\crop\x_30,y_34,w_971,h_734\fill\w_467,h_353,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto\77007a494f80cf95ee28b8bb3254.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_0a6214100df249b4bdba2557733ec8f3~mv2.jpg/v1/fill/w_417,h_277,q_90,enc_avif,quality_auto/efe9a6_0a6214100df249b4bdba2557733ec8f3~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_0a6214100df249b4bdba2557733ec8f3~mv2.jpg\v1\fill\w_417,h_277,q_90,enc_avif,quality_auto\efe9a6_0a6214100df249b4bdba2557733ec8f3~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_12f3ea0912af47fe91cc7bcc23f7541d~mv2.png/v1/fill/w_28,h_28,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Icons-04.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_12f3ea0912af47fe91cc7bcc23f7541d~mv2.png\v1\fill\w_28,h_28,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\Icons-04.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_1555c29dde594ee3b532e06fe2d6f026~mv2.jpg/v1/crop/x_0,y_105,w_1889,h_1407/fill/w_595,h_443,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/foto con martina_JPG.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_1555c29dde594ee3b532e06fe2d6f026~mv2.jpg\v1\crop\x_0,y_105,w_1889,h_1407\fill\w_595,h_443,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto\foto con martina_JPG.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_158fcaa0b82745d9929e29f639b44708~mv2.jpg/v1/crop/x_309,y_0,w_2871,h_2379/fill/w_426,h_353,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/pagina col.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_158fcaa0b82745d9929e29f639b44708~mv2.jpg\v1\crop\x_309,y_0,w_2871,h_2379\fill\w_426,h_353,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto\pagina col.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_19f1281c6bf64486932abe4e4e4ab7e4~mv2.png/v1/fill/w_193,h_193,fp_0.57_0.28,q_90,enc_avif,quality_auto/efe9a6_19f1281c6bf64486932abe4e4e4ab7e4~mv2.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_19f1281c6bf64486932abe4e4e4ab7e4~mv2.png\v1\fill\w_193,h_193,fp_0.57_0.28,q_90,enc_avif,quality_auto\efe9a6_19f1281c6bf64486932abe4e4e4ab7e4~mv2.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_26f1788fc4a74922b5145261163a7a02~mv2.jpg/v1/fill/w_122,h_92,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/efe9a6_26f1788fc4a74922b5145261163a7a02~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_26f1788fc4a74922b5145261163a7a02~mv2.jpg\v1\fill\w_122,h_92,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto\efe9a6_26f1788fc4a74922b5145261163a7a02~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_275f8ed94f0f4b289e74013bdf59061b~mv2.png/v1/fill/w_30,h_28,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Icons-06.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_275f8ed94f0f4b289e74013bdf59061b~mv2.png\v1\fill\w_30,h_28,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\Icons-06.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_2848531dd13a40aaadf3fa3288bec2e0~mv2.jpg/v1/fill/w_122,h_163,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/efe9a6_2848531dd13a40aaadf3fa3288bec2e0~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_2848531dd13a40aaadf3fa3288bec2e0~mv2.jpg\v1\fill\w_122,h_163,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto\efe9a6_2848531dd13a40aaadf3fa3288bec2e0~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_2c64c76eb1404e699ecc67af624381ff~mv2.png/v1/fill/w_193,h_193,q_90,enc_avif,quality_auto/efe9a6_2c64c76eb1404e699ecc67af624381ff~mv2.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_2c64c76eb1404e699ecc67af624381ff~mv2.png\v1\fill\w_193,h_193,q_90,enc_avif,quality_auto\efe9a6_2c64c76eb1404e699ecc67af624381ff~mv2.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_2cf73da3a9ff43e6b6c07209b7fbdcfb~mv2.jpg/v1/fill/w_109,h_192,q_90,enc_avif,quality_auto/efe9a6_2cf73da3a9ff43e6b6c07209b7fbdcfb~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_2cf73da3a9ff43e6b6c07209b7fbdcfb~mv2.jpg\v1\fill\w_109,h_192,q_90,enc_avif,quality_auto\efe9a6_2cf73da3a9ff43e6b6c07209b7fbdcfb~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_34e85bb76d8e457ebd9a69a85355fbd8~mv2.jpg/v1/fill/w_361,h_361,q_90,enc_avif,quality_auto/efe9a6_34e85bb76d8e457ebd9a69a85355fbd8~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_34e85bb76d8e457ebd9a69a85355fbd8~mv2.jpg\v1\fill\w_361,h_361,q_90,enc_avif,quality_auto\efe9a6_34e85bb76d8e457ebd9a69a85355fbd8~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_383be24a9145483abe4b99bf7d7c3936~mv2.png/v1/fill/w_193,h_193,q_90,enc_avif,quality_auto/efe9a6_383be24a9145483abe4b99bf7d7c3936~mv2.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_383be24a9145483abe4b99bf7d7c3936~mv2.png\v1\fill\w_193,h_193,q_90,enc_avif,quality_auto\efe9a6_383be24a9145483abe4b99bf7d7c3936~mv2.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_3bbd83db1025484894a9d7f5d3aff22d~mv2.jpg/v1/fill/w_152,h_114,q_90,enc_avif,quality_auto/efe9a6_3bbd83db1025484894a9d7f5d3aff22d~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_3bbd83db1025484894a9d7f5d3aff22d~mv2.jpg\v1\fill\w_152,h_114,q_90,enc_avif,quality_auto\efe9a6_3bbd83db1025484894a9d7f5d3aff22d~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_44d3bc6dd16743da820ef77cb7485e2ef000.jpg/v1/fill/w_108,h_61,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/efe9a6_44d3bc6dd16743da820ef77cb7485e2ef000.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_44d3bc6dd16743da820ef77cb7485e2ef000.jpg\v1\fill\w_108,h_61,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto\efe9a6_44d3bc6dd16743da820ef77cb7485e2ef000.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_4f446159054147b1a6dee9e9df247563f002.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_4f446159054147b1a6dee9e9df247563f002.jpg
+Content Type: image/jpg
+
+Uri: https://static.wixstatic.com/media/efe9a6_4f72b5905c0f446293583a3239c6f182~mv2.jpg/v1/fill/w_148,h_198,q_90,enc_avif,quality_auto/efe9a6_4f72b5905c0f446293583a3239c6f182~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_4f72b5905c0f446293583a3239c6f182~mv2.jpg\v1\fill\w_148,h_198,q_90,enc_avif,quality_auto\efe9a6_4f72b5905c0f446293583a3239c6f182~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_5333f9ec8af845d38b7ffc411929d93f~mv2.jpg/v1/fill/w_143,h_79,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/efe9a6_5333f9ec8af845d38b7ffc411929d93f~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_5333f9ec8af845d38b7ffc411929d93f~mv2.jpg\v1\fill\w_143,h_79,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto\efe9a6_5333f9ec8af845d38b7ffc411929d93f~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_583a367a9e564a26981bb54264becf6b~mv2.png/v1/fill/w_47,h_47,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/efe9a6_583a367a9e564a26981bb54264becf6b~mv2.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_583a367a9e564a26981bb54264becf6b~mv2.png\v1\fill\w_47,h_47,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\efe9a6_583a367a9e564a26981bb54264becf6b~mv2.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_5af5ddaa939b42d6864fdff18b713e70~mv2.jpg/v1/fill/w_370,h_283,q_90,enc_avif,quality_auto/efe9a6_5af5ddaa939b42d6864fdff18b713e70~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_5af5ddaa939b42d6864fdff18b713e70~mv2.jpg\v1\fill\w_370,h_283,q_90,enc_avif,quality_auto\efe9a6_5af5ddaa939b42d6864fdff18b713e70~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_5bf7090e85b845bdb212e9e1b72602cb~mv2.jpg/v1/fill/w_264,h_198,q_90,enc_avif,quality_auto/efe9a6_5bf7090e85b845bdb212e9e1b72602cb~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_5bf7090e85b845bdb212e9e1b72602cb~mv2.jpg\v1\fill\w_264,h_198,q_90,enc_avif,quality_auto\efe9a6_5bf7090e85b845bdb212e9e1b72602cb~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_5de8625bfdf24d708ff789105cd61e89~mv2.jpg/v1/fill/w_192,h_79,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/efe9a6_5de8625bfdf24d708ff789105cd61e89~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_5de8625bfdf24d708ff789105cd61e89~mv2.jpg\v1\fill\w_192,h_79,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto\efe9a6_5de8625bfdf24d708ff789105cd61e89~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_6076bf9302084ed08e2357ef4af5eaa2~mv2.jpg/v1/fill/w_193,h_193,q_90,enc_avif,quality_auto/efe9a6_6076bf9302084ed08e2357ef4af5eaa2~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_6076bf9302084ed08e2357ef4af5eaa2~mv2.jpg\v1\fill\w_193,h_193,q_90,enc_avif,quality_auto\efe9a6_6076bf9302084ed08e2357ef4af5eaa2~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_61ebb7b5bf0049539dcf6a06f8c5af4a~mv2.jpg/v1/fill/w_122,h_92,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/efe9a6_61ebb7b5bf0049539dcf6a06f8c5af4a~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_61ebb7b5bf0049539dcf6a06f8c5af4a~mv2.jpg\v1\fill\w_122,h_92,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto\efe9a6_61ebb7b5bf0049539dcf6a06f8c5af4a~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_648238fe62fe44f8be9678da0a836343~mv2.png/v1/fill/w_212,h_212,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Untitled-2-01.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_648238fe62fe44f8be9678da0a836343~mv2.png\v1\fill\w_212,h_212,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\Untitled-2-01.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_66f163d77bd14c2089623aa7f76896d3~mv2.jpg/v1/fill/w_366,h_234,q_90,enc_avif,quality_auto/efe9a6_66f163d77bd14c2089623aa7f76896d3~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_66f163d77bd14c2089623aa7f76896d3~mv2.jpg\v1\fill\w_366,h_234,q_90,enc_avif,quality_auto\efe9a6_66f163d77bd14c2089623aa7f76896d3~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_74dd6b86038a4e7a835ea76cc79a0e5f~mv2.jpg/v1/fill/w_978,h_483,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fotos kids pagina.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_74dd6b86038a4e7a835ea76cc79a0e5f~mv2.jpg\v1\fill\w_978,h_483,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\fotos kids pagina.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_7db2eac30b2d4d08ad8409c157e3a722~mv2.png/v1/fill/w_122,h_158,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/efe9a6_7db2eac30b2d4d08ad8409c157e3a722~mv2.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_7db2eac30b2d4d08ad8409c157e3a722~mv2.png\v1\fill\w_122,h_158,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto\efe9a6_7db2eac30b2d4d08ad8409c157e3a722~mv2.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_7e9d80c0cbb247cf9b55a8ba6b08376d~mv2.png/v1/fill/w_47,h_47,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/efe9a6_7e9d80c0cbb247cf9b55a8ba6b08376d~mv2.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_7e9d80c0cbb247cf9b55a8ba6b08376d~mv2.png\v1\fill\w_47,h_47,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\efe9a6_7e9d80c0cbb247cf9b55a8ba6b08376d~mv2.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_80fdd838e3fe46cdb43ba78f6afdbe1d~mv2.png/v1/fill/w_193,h_193,fp_0.49_0.44,q_90,enc_avif,quality_auto/efe9a6_80fdd838e3fe46cdb43ba78f6afdbe1d~mv2.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_80fdd838e3fe46cdb43ba78f6afdbe1d~mv2.png\v1\fill\w_193,h_193,fp_0.49_0.44,q_90,enc_avif,quality_auto\efe9a6_80fdd838e3fe46cdb43ba78f6afdbe1d~mv2.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_853485a44c204c438facb0fa3f83b215~mv2.png/v1/fill/w_193,h_193,fp_0.24_0.39,q_90,enc_avif,quality_auto/efe9a6_853485a44c204c438facb0fa3f83b215~mv2.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_853485a44c204c438facb0fa3f83b215~mv2.png\v1\fill\w_193,h_193,fp_0.24_0.39,q_90,enc_avif,quality_auto\efe9a6_853485a44c204c438facb0fa3f83b215~mv2.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_8ec645e3cd014ea6a543be77c895a05e~mv2.png/v1/fill/w_28,h_28,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Icons-03.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_8ec645e3cd014ea6a543be77c895a05e~mv2.png\v1\fill\w_28,h_28,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\Icons-03.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_9b8229d8c84c4444ae62923c15383926~mv2.jpg/v1/fill/w_181,h_241,q_90,enc_avif,quality_auto/efe9a6_9b8229d8c84c4444ae62923c15383926~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_9b8229d8c84c4444ae62923c15383926~mv2.jpg\v1\fill\w_181,h_241,q_90,enc_avif,quality_auto\efe9a6_9b8229d8c84c4444ae62923c15383926~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_9cb62ee2fc734a8289acf8ab0ec5e3b9~mv2.png/v1/fill/w_43,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/video-03.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_9cb62ee2fc734a8289acf8ab0ec5e3b9~mv2.png\v1\fill\w_43,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\video-03.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_9f20a5cdc268415194a717cd01915c45~mv2.png/v1/fill/w_91,h_91,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo-04.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_9f20a5cdc268415194a717cd01915c45~mv2.png\v1\fill\w_91,h_91,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\Logo-04.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_a37f12be22a64479bb7e9a3c4e4b26b1~mv2.jpg/v1/fill/w_180,h_241,q_90,enc_avif,quality_auto/efe9a6_a37f12be22a64479bb7e9a3c4e4b26b1~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_a37f12be22a64479bb7e9a3c4e4b26b1~mv2.jpg\v1\fill\w_180,h_241,q_90,enc_avif,quality_auto\efe9a6_a37f12be22a64479bb7e9a3c4e4b26b1~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_a5eeaaf24f384a23be6b60dff190d9ee~mv2.jpg/v1/fill/w_178,h_83,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/efe9a6_a5eeaaf24f384a23be6b60dff190d9ee~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_a5eeaaf24f384a23be6b60dff190d9ee~mv2.jpg\v1\fill\w_178,h_83,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto\efe9a6_a5eeaaf24f384a23be6b60dff190d9ee~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_af7aec50dae64f368a6ff3584bb9bf01~mv2.jpg/v1/fill/w_204,h_114,q_90,enc_avif,quality_auto/efe9a6_af7aec50dae64f368a6ff3584bb9bf01~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_af7aec50dae64f368a6ff3584bb9bf01~mv2.jpg\v1\fill\w_204,h_114,q_90,enc_avif,quality_auto\efe9a6_af7aec50dae64f368a6ff3584bb9bf01~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_bed4b3e55d724e33b96d7b366e838de2~mv2.png/v1/fill/w_87,h_86,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/pincel blanco.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_bed4b3e55d724e33b96d7b366e838de2~mv2.png\v1\fill\w_87,h_86,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\pincel blanco.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_c29648ebb1dd43fbaab9bf9d4078b072~mv2.jpg/v1/fill/w_256,h_192,q_90,enc_avif,quality_auto/efe9a6_c29648ebb1dd43fbaab9bf9d4078b072~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_c29648ebb1dd43fbaab9bf9d4078b072~mv2.jpg\v1\fill\w_256,h_192,q_90,enc_avif,quality_auto\efe9a6_c29648ebb1dd43fbaab9bf9d4078b072~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_cd481075c96a4cba96ae6d305e00db51~mv2.png/v1/fill/w_193,h_193,q_90,enc_avif,quality_auto/efe9a6_cd481075c96a4cba96ae6d305e00db51~mv2.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_cd481075c96a4cba96ae6d305e00db51~mv2.png\v1\fill\w_193,h_193,q_90,enc_avif,quality_auto\efe9a6_cd481075c96a4cba96ae6d305e00db51~mv2.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_d9591017d7fa4fecbb8b4853c3ac85d1~mv2.png/v1/fill/w_79,h_86,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/casco gladiador.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_d9591017d7fa4fecbb8b4853c3ac85d1~mv2.png\v1\fill\w_79,h_86,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\casco gladiador.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_dc1ccea843f044adb80b311df29c584bf002.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_dc1ccea843f044adb80b311df29c584bf002.jpg
+Content Type: image/jpg
+
+Uri: https://static.wixstatic.com/media/efe9a6_e4674752873341b9a73a134504d27063~mv2.jpg/v1/fill/w_193,h_193,q_90,enc_avif,quality_auto/efe9a6_e4674752873341b9a73a134504d27063~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_e4674752873341b9a73a134504d27063~mv2.jpg\v1\fill\w_193,h_193,q_90,enc_avif,quality_auto\efe9a6_e4674752873341b9a73a134504d27063~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_e4e0b6be6eec4ae287c2d49afc093213~mv2.png/v1/fill/w_37,h_38,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Icons_-09.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_e4e0b6be6eec4ae287c2d49afc093213~mv2.png\v1\fill\w_37,h_38,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto\Icons_-09.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/media/efe9a6_f1b1450695e241759dffa7add057573df002.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_f1b1450695e241759dffa7add057573df002-1.jpg
+Content Type: image/jpg
+
+Uri: https://static.wixstatic.com/media/efe9a6_f1b1450695e241759dffa7add057573df002.jpg/v1/fill/w_1280,h_720,enc_auto/file.jpeg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_f1b1450695e241759dffa7add057573df002.jpg\v1\fill\w_1280,h_720,enc_auto\file.jpeg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_f1b1450695e241759dffa7add057573df002.jpg/v1/fill/w_1280,h_720,enc_auto/file.jpeg 1x, https:/static.wixstatic.com/media/efe9a6_f1b1450695e241759dffa7add057573df002.jpg/v1/fill/w_2560,h_1440,enc_auto/file.jpeg 2x, https:/static.wixstatic.com/media/efe9a6_f1b1450695e241759dffa7add057573df002.jpg/v1/fill/w_3840,h_2160,enc_auto/file.jpeg 3x
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_f1b1450695e241759dffa7add057573df002.jpg\v1\fill\w_1280,h_720,enc_auto\file.jpeg 1x, https\static.wixstatic.com\media\file.jpeg 3x
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_f1b1450695e241759dffa7add057573df002.jpg/v1/fill/w_2560,h_1440,enc_auto/file.jpeg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_f1b1450695e241759dffa7add057573df002.jpg\v1\fill\w_2560,h_1440,enc_auto\file.jpeg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_f1b1450695e241759dffa7add057573df002.jpg/v1/fill/w_3840,h_2160,enc_auto/file.jpeg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_f1b1450695e241759dffa7add057573df002.jpg\v1\fill\w_3840,h_2160,enc_auto\file.jpeg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_f521be00abb840fc8fee9944707d1b5f~mv2.jpg/v1/fill/w_56,h_61,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/efe9a6_f521be00abb840fc8fee9944707d1b5f~mv2.jpg
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_f521be00abb840fc8fee9944707d1b5f~mv2.jpg\v1\fill\w_56,h_61,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto\efe9a6_f521be00abb840fc8fee9944707d1b5f~mv2.jpg
+Content Type: image/jpeg
+
+Uri: https://static.wixstatic.com/media/efe9a6_fe4742bf844d411a8c12f0f17b476ccb~mv2.png/v1/fill/w_193,h_193,fp_0.88_0.4,q_90,enc_avif,quality_auto/efe9a6_fe4742bf844d411a8c12f0f17b476ccb~mv2.png
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\media\efe9a6_fe4742bf844d411a8c12f0f17b476ccb~mv2.png\v1\fill\w_193,h_193,fp_0.88_0.4,q_90,enc_avif,quality_auto\efe9a6_fe4742bf844d411a8c12f0f17b476ccb~mv2.png
+Content Type: image/png
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_37400f6d380a4afdb04dc79499c5a158/ttf/file.ttf
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_37400f6d380a4afdb04dc79499c5a158\ttf\file.ttf
+Content Type: font/ttf
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_37400f6d380a4afdb04dc79499c5a158/woff/file.woff
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_37400f6d380a4afdb04dc79499c5a158\woff\file.woff
+Content Type: font/woff
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_37400f6d380a4afdb04dc79499c5a158/woff2/file.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_37400f6d380a4afdb04dc79499c5a158\woff2\file.woff2
+Content Type: font/woff2
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_778fe46dd1184b3db9ee7b86a83f8f54/ttf/file.ttf
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_778fe46dd1184b3db9ee7b86a83f8f54\ttf\file.ttf
+Content Type: font/ttf
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_778fe46dd1184b3db9ee7b86a83f8f54/woff/file.woff
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_778fe46dd1184b3db9ee7b86a83f8f54\woff\file.woff
+Content Type: font/woff
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_778fe46dd1184b3db9ee7b86a83f8f54/woff2/file.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_778fe46dd1184b3db9ee7b86a83f8f54\woff2\file.woff2
+Content Type: font/woff2
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_a037d1d506b9482d988ce6ed521bfee3/ttf/file.ttf
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_a037d1d506b9482d988ce6ed521bfee3\ttf\file.ttf
+Content Type: font/ttf
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_a037d1d506b9482d988ce6ed521bfee3/woff/file.woff
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_a037d1d506b9482d988ce6ed521bfee3\woff\file.woff
+Content Type: font/woff
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_a037d1d506b9482d988ce6ed521bfee3/woff2/file.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_a037d1d506b9482d988ce6ed521bfee3\woff2\file.woff2
+Content Type: font/woff2
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_c80281fef0004606abccc0112e1741bd/ttf/file.ttf
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_c80281fef0004606abccc0112e1741bd\ttf\file.ttf
+Content Type: font/ttf
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_c80281fef0004606abccc0112e1741bd/woff/file.woff
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_c80281fef0004606abccc0112e1741bd\woff\file.woff
+Content Type: font/woff
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_c80281fef0004606abccc0112e1741bd/woff2/file.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_c80281fef0004606abccc0112e1741bd\woff2\file.woff2
+Content Type: font/woff2
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_de3635d5374343d0a2035d526d4f42c2/ttf/file.ttf
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_de3635d5374343d0a2035d526d4f42c2\ttf\file.ttf
+Content Type: font/ttf
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_de3635d5374343d0a2035d526d4f42c2/woff/file.woff
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_de3635d5374343d0a2035d526d4f42c2\woff\file.woff
+Content Type: font/woff
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_de3635d5374343d0a2035d526d4f42c2/woff2/file.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_de3635d5374343d0a2035d526d4f42c2\woff2\file.woff2
+Content Type: font/woff2
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_f37d03d4af8d44768892dbc841aee402/ttf/file.ttf
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_f37d03d4af8d44768892dbc841aee402\ttf\file.ttf
+Content Type: font/ttf
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_f37d03d4af8d44768892dbc841aee402/woff/file.woff
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_f37d03d4af8d44768892dbc841aee402\woff\file.woff
+Content Type: font/woff
+
+Uri: https://static.wixstatic.com/ufonts/efe9a6_f37d03d4af8d44768892dbc841aee402/woff2/file.woff2
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\ufonts\efe9a6_f37d03d4af8d44768892dbc841aee402\woff2\file.woff2
+Content Type: font/woff2
+
+Uri: https://www.francescatheguide.com/
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\index.htm
+Content Type: text/html
+
+Uri: https://www.francescatheguide.com/copy-of-1-vatican
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\copy-of-1-vatican.html
+Content Type: text/html
+
+Uri: https://www.francescatheguide.com/copy-of-1-vatican-1
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\copy-of-1-vatican-1.html
+Content Type: text/html
+
+Uri: https://www.francescatheguide.com/copy-of-2-sistine-chapel
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\copy-of-2-sistine-chapel.html
+Content Type: text/html
+
+Uri: https://www.francescatheguide.com/copy-of-2-sistine-chapel-1
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\copy-of-2-sistine-chapel-1.html
+Content Type: text/html
+
+Uri: https://www.francescatheguide.com/copy-of-make-your-review
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\copy-of-make-your-review.html
+Content Type: text/html
+
+Uri: https://www.francescatheguide.com/copy-of-video-gallery
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\copy-of-video-gallery.html
+Content Type: text/html
+
+Uri: https://www.francescatheguide.com/kids-tours
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\kids-tours.html
+Content Type: text/html
+
+Uri: https://www.francescatheguide.com/live-sessions
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\live-sessions.html
+Content Type: text/html
+
+Uri: https://www.francescatheguide.com/make-your-review
+File Name: G:\Recovered_ 0_ 9_ 8\Lost Partition-1\D (NTFS)\www.francescatheguide.com\make-your-review.html
+Content Type: text/html
+
